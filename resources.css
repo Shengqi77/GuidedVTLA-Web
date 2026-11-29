@@ -5,3 +5,16 @@
 .button.pending:hover{transform:none}
 .cinema .button.pending{background:#17212ab3;color:#f2f4f7;border-color:#ffffff55;backdrop-filter:blur(6px)}
 @media(max-width:500px){.resource-button{padding:9px 12px;font-size:12px;gap:6px}.resource-button small{font-size:9px}}
+
+.data-resource{position:relative}
+.data-resource[open]{z-index:5}
+.data-resource summary{list-style:none;cursor:pointer}
+.data-resource summary::-webkit-details-marker{display:none}
+.data-caret{width:6px;height:6px;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(45deg);margin:-3px 1px 0}
+.data-resource[open] .data-caret{transform:rotate(225deg);margin-top:3px}
+.data-platforms{position:absolute;top:calc(100% + 8px);right:0;min-width:164px;padding:5px;background:#fff;color:#222;border:1px solid #dedfe3;border-radius:12px;box-shadow:0 8px 24px #17212a26;text-shadow:none;text-align:left}
+.data-platforms a{display:flex;align-items:center;gap:9px;padding:7px 9px;border-radius:7px;text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap}
+.data-platforms a:hover,.data-platforms a:focus-visible{background:#f3f3f6}
+.data-platform-icon{display:inline-grid;place-items:center;width:19px;height:19px;flex:none;font-size:16px;line-height:1}
+.modelscope-icon{color:#624aff}
+@media(max-width:500px){.data-platforms{right:50%;transform:translateX(50%)}}

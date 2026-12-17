@@ -15,4 +15,5 @@
 #paper-info .authors a:hover,#paper-info .authors a:focus-visible{text-decoration:underline}
 #paper-info .affiliations{font-size:18px;color:#363636}
 #paper-info .paper-subtitle{font-size:30px;font-weight:500;max-width:1030px}
+#paper-info .paper-conference{margin:-12px 0 22px;text-align:center;color:#514780;font-size:1rem;font-weight:650;letter-spacing:.04em}
 @media(max-width:760px){.cinema-content{width:100%}.cinema-subtitle{white-space:normal;font-size:21px}#paper-info .authors{font-size:17px;column-gap:12px}#paper-info .affiliations{font-size:14px}#paper-info .paper-subtitle{font-size:23px}}
